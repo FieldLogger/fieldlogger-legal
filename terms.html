@@ -10,7 +10,7 @@
             padding: 0;
             box-sizing: border-box;
         }
-        
+
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
             background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
@@ -18,7 +18,7 @@
             line-height: 1.6;
             padding: 20px;
         }
-        
+
         .container {
             max-width: 800px;
             margin: 0 auto;
@@ -29,7 +29,7 @@
             padding: 40px;
             box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
         }
-        
+
         h1 {
             font-size: 2.5rem;
             margin-bottom: 10px;
@@ -38,49 +38,53 @@
             -webkit-text-fill-color: transparent;
             background-clip: text;
         }
-        
+
         h2 {
             color: #667eea;
             margin-top: 30px;
             margin-bottom: 15px;
             font-size: 1.5rem;
         }
-        
+
         h3 {
             color: #9fa8da;
             margin-top: 20px;
             margin-bottom: 10px;
             font-size: 1.2rem;
         }
-        
-        p, ul {
+
+        p, ul, ol {
             margin-bottom: 15px;
             color: rgba(255, 255, 255, 0.9);
         }
-        
+
         ul {
             margin-left: 20px;
         }
-        
+
+        ol {
+            margin-left: 24px;
+        }
+
         li {
             margin-bottom: 8px;
         }
-        
+
         a {
             color: #667eea;
             text-decoration: none;
         }
-        
+
         a:hover {
             text-decoration: underline;
         }
-        
+
         .meta {
             color: rgba(255, 255, 255, 0.6);
             font-size: 0.9rem;
             margin-bottom: 30px;
         }
-        
+
         .back-link {
             display: inline-block;
             margin-bottom: 20px;
@@ -92,19 +96,58 @@
             text-decoration: none;
             transition: all 0.3s ease;
         }
-        
+
         .back-link:hover {
             background: rgba(102, 126, 234, 0.3);
             transform: translateX(-5px);
         }
-        
+
+        .table-wrap {
+            overflow-x: auto;
+            margin-bottom: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+        }
+
+        th, td {
+            text-align: left;
+            vertical-align: top;
+            padding: 10px 12px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        th {
+            color: #9fa8da;
+            font-weight: 600;
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .contact {
+            line-height: 1.8;
+        }
+
         @media (max-width: 640px) {
             .container {
                 padding: 30px 20px;
             }
-            
+
             h1 {
                 font-size: 2rem;
+            }
+
+            table {
+                min-width: 560px;
             }
         }
     </style>
@@ -112,118 +155,157 @@
 <body>
     <div class="container">
         <a href="index.html" class="back-link">← Back to Legal Documents</a>
-        
-        <h1>Terms of Service</h1>
+
+        <h1>FieldLogger Terms of Service</h1>
         <div class="meta">
-            <strong>Last Updated:</strong> December 14, 2025<br>
-            <strong>Effective Date:</strong> December 14, 2025
+            <strong>Last updated:</strong> December 12, 2026
         </div>
 
-        <h2>Acceptance of Terms</h2>
-        <p>By downloading, installing, or using FieldLogger Pro (the "App"), you agree to these Terms of Service ("Terms"). If you do not agree, do not use the App.</p>
+        <p>These Terms are a legal agreement between you and Wolfando LLC ("Wolfando", "we", "us"), a Massachusetts limited liability company, for your use of the FieldLogger Pro app for iPhone and iPad ("FieldLogger" or "the app"). By signing in to or using FieldLogger you agree to these Terms. If you do not agree, do not use the app.</p>
 
-        <h2>Description of Service</h2>
-        <p>FieldLogger is a mobile application designed for construction professionals and field workers to create, manage, and organize tasks using voice input and AI-powered transcription.</p>
-
-        <h3>Features Include:</h3>
+        <p>The points most people want to know first:</p>
         <ul>
-            <li>Voice-to-text task creation</li>
-            <li>Manual task entry</li>
-            <li>Task organization with tags</li>
-            <li>Multi-device sync via CloudKit (optional)</li>
-            <li>Voice recording with AI transcription</li>
+            <li>FieldLogger is a paid subscription with a free trial. It renews automatically until you cancel with Apple.</li>
+            <li>Voice notes and Meeting Mode send audio and text to outside AI services. The app asks your permission first.</li>
+            <li>AI results can be wrong. Check them before you rely on them.</li>
+            <li>If you record a meeting, getting everyone's consent is your responsibility.</li>
+            <li>Your records live on your device and in your iCloud. Keeping copies of anything important is up to you.</li>
         </ul>
 
-        <h2>Account Requirements</h2>
+        <h2>1. Who can use FieldLogger</h2>
+        <p>You must be at least 18 years old and able to enter into a binding contract. You sign in with Sign in with Apple, and you are responsible for what happens in the app on your devices and under your Apple Account.</p>
+        <p>If you use FieldLogger for your work, you confirm that your employer and the rules of your project allow you to use it, including to store project information and to record meetings.</p>
+
+        <h2>2. What FieldLogger is</h2>
+        <p>FieldLogger is a tool for capturing tasks, notes, photos, documents and meeting records. It requires a supported version of iOS or iPadOS, and some features need an internet connection. We may add, change or remove features.</p>
+
+        <h2>3. Subscriptions and billing</h2>
+        <p>Creating tasks and recording meetings require an active subscription or free trial.</p>
         <ul>
-            <li>You must sign in using Sign in with Apple.</li>
-            <li>You must be at least 13 years old to use the App.</li>
-            <li>You are responsible for maintaining the security of your account.</li>
-            <li>You may not share your account with others.</li>
+            <li><strong>Plans and prices.</strong> FieldLogger Pro is offered as a monthly plan and an annual plan. The price is shown in the app before you buy, currently US$12.99 per month or US$129.00 per year. Prices may differ by country and may change.</li>
+            <li><strong>Free trial.</strong> New subscribers may be offered a two-week free trial. If you do not cancel at least 24 hours before the trial ends, it converts to the paid plan you chose and your Apple Account is charged.</li>
+            <li><strong>Payment and renewal.</strong> Payment is charged to your Apple Account when you confirm the purchase. Your subscription renews automatically for the same period unless you cancel at least 24 hours before the current period ends. Your account is charged for renewal within 24 hours before the end of the current period.</li>
+            <li><strong>Cancelling.</strong> You manage and cancel your subscription in your Apple Account settings, or through Manage Subscription in the app's Settings. Deleting the app or deleting your FieldLogger account does not cancel your subscription.</li>
+            <li><strong>Refunds.</strong> Purchases are processed by Apple, and refunds are handled by Apple under its policies. We cannot issue refunds ourselves. Except where the law requires it, there are no refunds or credits for partly used periods.</li>
+            <li><strong>When a subscription ends.</strong> You keep access to the content you already created, and you can export or delete it. You cannot create new tasks or start new meeting recordings until you subscribe again.</li>
         </ul>
 
-        <h2>Acceptable Use</h2>
-        <p>You agree to:</p>
+        <h2>4. AI features</h2>
+        <p>Voice notes and Meeting Mode use third-party artificial intelligence services, currently OpenAI, Deepgram and Anthropic, to turn speech into text and text into tasks, action items and summaries. Our <a href="privacy.html">Privacy Policy</a> explains what is sent to each. The app does not send anything to them until you give permission in the app, and you can withdraw that permission in Settings. Without permission, voice notes and Meeting Mode do not work.</p>
+        <p>AI output can be wrong. Transcripts, tasks, dates, times, quantities, names, tags, action items and summaries may be inaccurate, incomplete or missing. <strong>You are responsible for reviewing AI output before you rely on it or share it.</strong></p>
+        <p>Reminders, alarms and timers depend on your device and its settings and may not always fire. Do not rely on FieldLogger as your only reminder for anything where a missed alert could cause harm or loss.</p>
+
+        <h2>5. Recording meetings and other people</h2>
+        <p>Meeting Mode records everyone within range of your device's microphone.</p>
+        <p>Many places, including a number of U.S. states, require the consent of every person in a conversation before it is recorded. Recording without that consent can be a crime and can expose you to civil claims.</p>
+        <p>Before each recording, you agree to:</p>
         <ul>
-            <li>Use the App for lawful purposes only.</li>
-            <li>Not attempt to hack, reverse-engineer, or exploit the App.</li>
-            <li>Not abuse the voice recording or AI features for malicious purposes.</li>
-            <li>Not upload illegal, harmful, or offensive content.</li>
+            <li>tell everyone present that the meeting is being recorded and that the recording will be transcribed by third-party AI services;</li>
+            <li>obtain every consent the law requires where you and the other participants are located; and</li>
+            <li>not record anyone who objects, and not record where recording is prohibited by law, contract, or the rules of your employer or the site.</li>
+        </ul>
+        <p>FieldLogger does not notify other participants and does not play a recording tone. <strong>You alone are responsible for making sure each recording is lawful.</strong></p>
+
+        <h2>6. Your content</h2>
+        <p>You own the content you create in FieldLogger. We claim no ownership of it. Your content is stored on your device and in your own iCloud account, and we cannot access it there.</p>
+        <p>You give us a limited permission to transmit and process your content through our service providers, only as needed to provide the features you choose to use.</p>
+        <p>You are responsible for your content. That includes having the right to capture, store and send it, including information about other people (contacts, meeting attendees, and people named or recorded) and information belonging to your employer or its clients.</p>
+
+        <h2>7. Your records are your responsibility</h2>
+        <p>FieldLogger is a productivity tool. It is not a system of record and is not a substitute for your company's official project documentation.</p>
+        <ul>
+            <li><strong>Keep your own copies.</strong> A lost or damaged device, a failed sync or a software error can cause data to be lost. Keep independent copies of anything important. Export My Data in Settings saves a copy of your content.</li>
+            <li><strong>Meeting audio lives on one device.</strong> A meeting's audio recording is stored only on the device that recorded it and in that device's backups. It does not sync to your other devices.</li>
+            <li><strong>No certification.</strong> Dates, times and transcripts are produced by your device and by AI services. We do not certify that any record is accurate or complete, or that it will be accepted as evidence in any dispute or proceeding.</li>
         </ul>
 
-        <h2>Subscription and Payments</h2>
-
-        <h3>Free Tier:</h3>
+        <h2>8. Acceptable use</h2>
+        <p>You agree not to:</p>
         <ul>
-            <li>50 tasks lifetime limit</li>
-            <li>Full feature access</li>
+            <li>use FieldLogger for anything unlawful, including recording people without the consent the law requires;</li>
+            <li>reverse engineer, decompile or modify the app, except where the law allows this despite a contract;</li>
+            <li>extract or use the app's credentials, or use our proxy service other than through the app;</li>
+            <li>interfere with the app or the services it depends on, or use them in a way that imposes an unreasonable load; or</li>
+            <li>store or send content that is illegal.</li>
         </ul>
 
-        <h3>Pro Tier:</h3>
-        <ul>
-            <li>Unlimited tasks</li>
-            <li>Billed monthly ($12.99/month) or annually ($129/year)</li>
-            <li>Subscriptions managed through Apple App Store</li>
-            <li>Cancel anytime via App Store subscriptions</li>
-            <li>No refunds for partial months/years</li>
-        </ul>
+        <h2>9. Your license to use the app</h2>
+        <p>The app is licensed to you, not sold. We grant you a personal, non-exclusive, non-transferable, revocable license to use FieldLogger on any Apple-branded device that you own or control, as permitted by the Usage Rules in the Apple Media Services Terms and Conditions. The app may also be accessed and used by other accounts associated with you through Family Sharing or volume purchasing.</p>
+        <p>Wolfando and its licensors own the app and all rights in it. If you send us feedback or suggestions, we may use them without obligation to you.</p>
 
-        <h3>Trial Period:</h3>
-        <p>The 50 free tasks serve as your evaluation period. No additional trial period is provided.</p>
+        <h2>10. Privacy</h2>
+        <p>Our <a href="privacy.html">Privacy Policy</a> describes how information is handled when you use FieldLogger. Please read it.</p>
 
-        <h2>Data and Privacy</h2>
-        <p>Your use of FieldLogger is subject to our <a href="privacy.html">Privacy Policy</a>. By using the App, you consent to data collection and processing as described in the Privacy Policy.</p>
+        <h2>11. Third-party services</h2>
+        <p>FieldLogger depends on services run by others, including Apple, OpenAI, Deepgram, Anthropic, Cloudflare and Google. We do not control them, and they may change or become unavailable. You must comply with any third-party terms that apply to your use of the app, such as your wireless data agreement.</p>
 
-        <h2>Intellectual Property</h2>
-        <p>The App, including all code, design, text, and graphics, is owned by FieldLogger and protected by copyright and trademark laws. You may not copy, modify, distribute, or reverse-engineer the App.</p>
+        <h2>12. Disclaimer of warranties</h2>
+        <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, FIELDLOGGER IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED OR STATUTORY, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.</p>
+        <p>We do not warrant that the app will be uninterrupted or error-free, that AI output will be accurate, that your content will be preserved, or that reminders and alarms will fire.</p>
+        <p>Some places do not allow certain warranties to be excluded. Where that is so, the exclusions above apply only as far as the law allows, and your statutory rights are not affected.</p>
 
-        <h2>AI-Generated Content</h2>
-        <p>FieldLogger uses AI services (OpenAI Whisper, GPT-4o-mini, Claude Sonnet) to transcribe audio and parse tasks. AI-generated content may contain errors or inaccuracies. <strong>You are responsible for reviewing and verifying all AI-generated content.</strong></p>
-
-        <h2>Disclaimer of Warranties</h2>
-        <p>THE APP IS PROVIDED "AS IS" WITHOUT WARRANTIES OF ANY KIND. WE DO NOT GUARANTEE:</p>
-        <ul>
-            <li>Uninterrupted or error-free operation</li>
-            <li>Accuracy of AI transcriptions or task parsing</li>
-            <li>Compatibility with all devices or iOS versions</li>
-            <li>Data backup or recovery (though we implement reasonable protections)</li>
-        </ul>
-
-        <h2>Limitation of Liability</h2>
+        <h2>13. Limitation of liability</h2>
         <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW:</p>
         <ul>
-            <li>We are not liable for any indirect, incidental, or consequential damages.</li>
-            <li>Our total liability is limited to the amount you paid in the past 12 months (or $50 if free tier).</li>
-            <li>We are not responsible for data loss, project delays, or business impacts resulting from app usage.</li>
+            <li>WOLFANDO IS NOT LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR LOST PROFITS, LOST DATA, PROJECT DELAYS, BACK-CHARGES, OR THE OUTCOME OF ANY DISPUTE, ARISING FROM YOUR USE OF OR INABILITY TO USE FIELDLOGGER; AND</li>
+            <li>WOLFANDO'S TOTAL LIABILITY FOR ALL CLAIMS RELATING TO FIELDLOGGER IS LIMITED TO THE GREATER OF (A) THE AMOUNT YOU PAID FOR FIELDLOGGER IN THE 12 MONTHS BEFORE THE CLAIM AROSE AND (B) US$50.</li>
         </ul>
-        <p><strong>Construction-Specific Disclaimer:</strong> FieldLogger is a productivity tool, not a substitute for professional project management systems. Critical project information should be backed up and verified through other means.</p>
+        <p>Nothing in these Terms limits liability that cannot be limited under the law that applies to you.</p>
 
-        <h2>Account Termination</h2>
-        <p>We may suspend or terminate your account if you:</p>
+        <h2>14. Your indemnity</h2>
+        <p>To the extent the law allows, you agree to defend and indemnify Wolfando against third-party claims, and the related losses and reasonable legal costs, that arise from:</p>
         <ul>
-            <li>Violate these Terms</li>
-            <li>Abuse the service or AI features</li>
-            <li>Engage in fraudulent activity</li>
+            <li>a recording you made, including one made without a consent the law required;</li>
+            <li>your content, including content you had no right to capture, store or send; or</li>
+            <li>your breach of these Terms or of any law.</li>
         </ul>
-        <p>You may delete your account anytime via Settings → Delete Account.</p>
 
-        <h2>Changes to Terms</h2>
-        <p>We may update these Terms from time to time. Significant changes will be communicated via the app or email. Continued use after changes indicates acceptance.</p>
+        <h2>15. Ending your use</h2>
+        <p>You may stop using FieldLogger at any time. Delete Account in Settings removes your content from the app and requests its removal from your iCloud. Deleting your account does not cancel your subscription, which you cancel with Apple.</p>
+        <p>We may end or suspend your license if you seriously or repeatedly break these Terms. We may also discontinue FieldLogger. If we do, we will give reasonable notice where we can, so that you can export your content.</p>
+        <p>Sections 4 through 7, 12 through 14, and 17 through 19 continue to apply after your use ends.</p>
 
-        <h2>Governing Law</h2>
-        <p>These Terms are governed by the laws of the Commonwealth of Massachusetts, United States. Any disputes will be resolved in the courts of Worcester County, Massachusetts.</p>
+        <h2>16. Changes to these Terms</h2>
+        <p>We may update these Terms. We will post the updated Terms at the same web address with a new date. For material changes we will also note the change in the app's App Store update notes at least 14 days before it takes effect. If you keep using FieldLogger after a change takes effect, you accept the updated Terms. If you do not agree, stop using the app and cancel your subscription.</p>
 
-        <h2>Contact Us</h2>
-        <p>Questions about these Terms?</p>
-        <p>
-            <strong>Email:</strong> <a href="mailto:admin@fieldloggerapp.com">admin@fieldloggerapp.com</a><br>
-            <strong>Website:</strong> <a href="https://fieldlogger.app">https://fieldlogger.app</a>
+        <h2>17. Governing law and disputes</h2>
+        <p>These Terms are governed by the laws of the Commonwealth of Massachusetts, without regard to its conflict-of-law rules.</p>
+        <ul>
+            <li><strong>Talk to us first.</strong> Before filing a claim, contact us at the address in section 20 and give us 30 days to try to resolve it.</li>
+            <li><strong>Courts.</strong> Any claim that is not resolved will be brought only in the state or federal courts located in Worcester County, Massachusetts, and you and we consent to those courts.</li>
+            <li><strong>No class actions.</strong> To the extent the law allows, you and we may each bring claims only in an individual capacity, and not as a plaintiff or class member in any class or representative proceeding.</li>
+        </ul>
+        <p>If you are a consumer living outside the United States, you may also have the benefit of mandatory protections of the law of your country, and nothing in this section takes them away.</p>
+
+        <h2>18. Apple terms</h2>
+        <p>The following applies because you obtain FieldLogger through Apple's App Store.</p>
+        <ol>
+            <li><strong>Acknowledgement.</strong> These Terms are between you and Wolfando only, and not with Apple. Wolfando, not Apple, is solely responsible for FieldLogger and its content. Nothing in these Terms sets usage rules that conflict with the Apple Media Services Terms and Conditions.</li>
+            <li><strong>Scope of license.</strong> Your license is as stated in section 9.</li>
+            <li><strong>Maintenance and support.</strong> Wolfando is solely responsible for any maintenance and support of FieldLogger. Apple has no obligation to provide maintenance or support for it.</li>
+            <li><strong>Warranty.</strong> Wolfando is responsible for any warranty that has not been effectively disclaimed. If FieldLogger fails to conform to an applicable warranty, you may notify Apple, and Apple will refund the purchase price, if any. To the maximum extent permitted by law, Apple has no other warranty obligation for FieldLogger, and any other claims, losses, damages or costs attributable to a failure to conform to a warranty are Wolfando's responsibility, subject to these Terms.</li>
+            <li><strong>Product claims.</strong> Wolfando, not Apple, is responsible for addressing any claim by you or a third party relating to FieldLogger or your possession or use of it, including product liability claims, claims that it fails to conform to a legal or regulatory requirement, and claims under consumer protection, privacy or similar laws.</li>
+            <li><strong>Intellectual property.</strong> If a third party claims that FieldLogger or your possession and use of it infringes that party's intellectual property rights, Wolfando, not Apple, is solely responsible for investigating, defending, settling and discharging the claim.</li>
+            <li><strong>Legal compliance.</strong> You represent and warrant that you are not located in a country that is subject to a U.S. Government embargo or that the U.S. Government has designated as a "terrorist supporting" country, and that you are not on any U.S. Government list of prohibited or restricted parties.</li>
+            <li><strong>Contact.</strong> Questions, complaints and claims about FieldLogger go to Wolfando at the address in section 20.</li>
+            <li><strong>Third-party terms.</strong> You must comply with applicable third-party terms of agreement when using FieldLogger.</li>
+            <li><strong>Third-party beneficiary.</strong> Apple and its subsidiaries are third-party beneficiaries of these Terms. Once you accept these Terms, Apple has the right, and is deemed to have accepted the right, to enforce them against you as a third-party beneficiary.</li>
+        </ol>
+
+        <h2>19. General</h2>
+        <p>These Terms and the Privacy Policy are the whole agreement between you and Wolfando about FieldLogger. If a court finds part of these Terms unenforceable, the rest stays in effect. Our not enforcing a term is not a waiver of it. You may not transfer your rights under these Terms. We may transfer ours to a successor to our business.</p>
+
+        <h2>20. Contact</h2>
+        <p class="contact">
+            Wolfando LLC<br>
+            82 Wendell Ave Ste 100, Pittsfield, MA 01201, USA<br>
+            Telephone: +1 (508) 686-1381<br>
+            Email: <a href="mailto:admin@fieldloggerapp.com">admin@fieldloggerapp.com</a>
         </p>
 
         <hr style="margin: 30px 0; border: none; border-top: 1px solid rgba(255, 255, 255, 0.1);">
         <p style="text-align: center; color: rgba(255, 255, 255, 0.5); font-size: 0.9rem;">
-            © 2025 FieldLogger Pro. All rights reserved.<br>
-            By using FieldLogger, you acknowledge that you have read, understood, and agree to these Terms of Service.
+            © 2026 Wolfando LLC. All rights reserved.
         </p>
     </div>
 </body>

@@ -10,7 +10,7 @@
             padding: 0;
             box-sizing: border-box;
         }
-        
+
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
             background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
@@ -18,7 +18,7 @@
             line-height: 1.6;
             padding: 20px;
         }
-        
+
         .container {
             max-width: 800px;
             margin: 0 auto;
@@ -29,7 +29,7 @@
             padding: 40px;
             box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
         }
-        
+
         h1 {
             font-size: 2.5rem;
             margin-bottom: 10px;
@@ -38,49 +38,53 @@
             -webkit-text-fill-color: transparent;
             background-clip: text;
         }
-        
+
         h2 {
             color: #667eea;
             margin-top: 30px;
             margin-bottom: 15px;
             font-size: 1.5rem;
         }
-        
+
         h3 {
             color: #9fa8da;
             margin-top: 20px;
             margin-bottom: 10px;
             font-size: 1.2rem;
         }
-        
-        p, ul {
+
+        p, ul, ol {
             margin-bottom: 15px;
             color: rgba(255, 255, 255, 0.9);
         }
-        
+
         ul {
             margin-left: 20px;
         }
-        
+
+        ol {
+            margin-left: 24px;
+        }
+
         li {
             margin-bottom: 8px;
         }
-        
+
         a {
             color: #667eea;
             text-decoration: none;
         }
-        
+
         a:hover {
             text-decoration: underline;
         }
-        
+
         .meta {
             color: rgba(255, 255, 255, 0.6);
             font-size: 0.9rem;
             margin-bottom: 30px;
         }
-        
+
         .back-link {
             display: inline-block;
             margin-bottom: 20px;
@@ -92,19 +96,58 @@
             text-decoration: none;
             transition: all 0.3s ease;
         }
-        
+
         .back-link:hover {
             background: rgba(102, 126, 234, 0.3);
             transform: translateX(-5px);
         }
-        
+
+        .table-wrap {
+            overflow-x: auto;
+            margin-bottom: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+        }
+
+        th, td {
+            text-align: left;
+            vertical-align: top;
+            padding: 10px 12px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        th {
+            color: #9fa8da;
+            font-weight: 600;
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .contact {
+            line-height: 1.8;
+        }
+
         @media (max-width: 640px) {
             .container {
                 padding: 30px 20px;
             }
-            
+
             h1 {
                 font-size: 2rem;
+            }
+
+            table {
+                min-width: 560px;
             }
         }
     </style>
@@ -112,114 +155,210 @@
 <body>
     <div class="container">
         <a href="index.html" class="back-link">← Back to Legal Documents</a>
-        
-        <h1>Privacy Policy</h1>
+
+        <h1>FieldLogger Privacy Policy</h1>
         <div class="meta">
-            <strong>Last Updated:</strong> December 14, 2025<br>
-            <strong>Effective Date:</strong> December 14, 2025
+            <strong>Last updated:</strong> December 12, 2026
         </div>
 
-        <h2>Introduction</h2>
-        <p>FieldLogger Pro ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use the FieldLogger mobile application (the "App").</p>
+        <p>This policy explains what happens to information when you use the FieldLogger Pro app for iPhone and iPad ("FieldLogger" or "the app"), made by Wolfando LLC ("Wolfando", "we", "us").</p>
 
-        <h2>Information We Collect</h2>
-
-        <h3>Authentication Information</h3>
+        <p>The short version:</p>
         <ul>
-            <li><strong>Apple ID:</strong> We use Sign in with Apple for authentication. We receive a unique user identifier and, if you choose to share it, your email address.</li>
-            <li><strong>Name:</strong> If provided through Sign in with Apple, we store your name for personalization.</li>
+            <li>Your tasks, notes, photos, files, contacts and meeting records are stored on your device and in your own iCloud. We cannot see them.</li>
+            <li>When you use voice notes or Meeting Mode, audio and text are sent to outside AI services to be turned into text and tasks. The app asks you first. None of those services uses your content to train its AI models.</li>
+            <li>We do not collect your name, your email address or your location. There are no ads and no tracking, and we do not sell personal information.</li>
+            <li>Meeting Mode records other people. Telling them and getting their consent is your responsibility.</li>
         </ul>
 
-        <h3>Task and Content Data</h3>
+        <h2>1. Who we are</h2>
+        <p>Wolfando LLC is a Massachusetts limited liability company and is responsible for the information handling described in this policy. Our contact details are in section 14.</p>
+
+        <h2>2. What FieldLogger handles and where it goes</h2>
+        <p><strong>Content stored on your device and in your iCloud.</strong> Your tasks, notes, transcripts, meeting summaries and action items, photos and their annotations, scanned documents, file attachments, the contacts in your Directory, meeting attendee names and trades, tags, and reminders are stored in the app on your device. They sync between your own devices through your private iCloud database, which is run by Apple. We have no access to your device or your iCloud. Your device backups, if you make them, include the app's content.</p>
+        <p><strong>Content sent to AI services.</strong> Two features send content off your device to be processed:</p>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>When you</th>
+                        <th>What is sent</th>
+                        <th>To</th>
+                        <th>What they do with it</th>
+                        <th>How long they keep it</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Record a voice note</td>
+                        <td>The audio recording</td>
+                        <td>OpenAI</td>
+                        <td>Turn speech into text</td>
+                        <td>Not kept after transcription</td>
+                    </tr>
+                    <tr>
+                        <td>Record a voice note</td>
+                        <td>The transcript, your tag names, and the current date and time</td>
+                        <td>Anthropic</td>
+                        <td>Turn the text into tasks</td>
+                        <td>Up to 30 days</td>
+                    </tr>
+                    <tr>
+                        <td>Use Meeting Mode</td>
+                        <td>The meeting audio</td>
+                        <td>Deepgram</td>
+                        <td>Turn speech into text</td>
+                        <td>Not kept after transcription</td>
+                    </tr>
+                    <tr>
+                        <td>Use Meeting Mode</td>
+                        <td>The meeting transcript</td>
+                        <td>Anthropic</td>
+                        <td>Produce action items and a summary</td>
+                        <td>Up to 30 days</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p>These services process this content for us and do not use it to train their AI models. Nothing that identifies your account is sent with it. Whatever was said, including names, is part of the audio and text.</p>
+        <p>The app asks for your permission before it sends anything to these services, and you can turn that permission off in Settings. If you record a voice note while offline, the app sends it automatically when you are back online, provided permission is on. Typed tasks, photos, scans, files and contacts are never sent to these services.</p>
+        <p><strong>Our proxy.</strong> Requests to the AI services pass through a relay that we run on Cloudflare. It does not store your audio or text. Cloudflare keeps a technical record of each request for up to 7 days, which may include the time, the type of request, your IP address and the approximate location that address implies.</p>
+        <p><strong>Crash reports.</strong> If the app crashes, a report goes to Google's Firebase Crashlytics so we can fix the problem. It contains technical details of the crash, your device model, your iOS and app versions, and an identifier for the app installation. It does not contain your content. Google keeps these reports for 90 days. We do not collect usage analytics.</p>
+        <p><strong>Sign in with Apple.</strong> You sign in with your Apple Account. We do not receive your name or email address. Apple gives the app an identifier that is unique to FieldLogger. It is kept in your device's Keychain and stored with your records in your iCloud. It is never sent to our proxy or to the AI services.</p>
+        <p><strong>Subscriptions.</strong> Apple handles purchases. We never see your payment details. Apple gives us sales reports that do not identify you.</p>
+        <p><strong>A one-time download.</strong> The first time the app runs, it downloads a speech-detection file from Hugging Face. None of your content is sent. Hugging Face can see the request and your IP address, as any website would.</p>
+        <p><strong>When you contact us.</strong> If you email us, we receive your email address and whatever you send. The app's bug-report form adds your device model, iOS version and app version to the email before you send it.</p>
+        <p><strong>This web page.</strong> Our Terms and Privacy Policy are hosted on GitHub Pages. GitHub may log the IP addresses of visitors to these pages.</p>
+
+        <h2>3. What we do not collect</h2>
         <ul>
-            <li><strong>Tasks:</strong> Text and metadata about tasks you create (title, creation date, completion status, tags).</li>
-            <li><strong>Voice Recordings:</strong> Audio recordings you create are temporarily stored locally for transcription processing.</li>
-            <li><strong>Transcriptions:</strong> Text transcriptions of your voice recordings generated by OpenAI's Whisper API.</li>
+            <li>Your location. The app does not use location services, and it removes embedded location from photos you add from your library.</li>
+            <li>Your name or email address, unless you email us.</li>
+            <li>Advertising identifiers or anything used to track you across apps and websites. Because we do not track you, there is nothing for a Do Not Track or similar browser signal to turn off.</li>
+            <li>Your address book. The app receives only the contacts you pick one at a time.</li>
+            <li>Voiceprints. The app and its providers do not identify people by their voices.</li>
         </ul>
 
-        <h3>Device Information</h3>
+        <h2>4. Meeting recordings and other people</h2>
+        <p>Meeting Mode records everyone within range of your device's microphone. The recording is sent to Deepgram and the transcript to Anthropic, as described above. The audio file is saved in the app on the device that recorded it. The app does not sync or upload it anywhere else, but it is included in that device's backups.</p>
+        <p>If you record a meeting, you are responsible for telling everyone present and getting any consent the law requires. Our <a href="terms.html">Terms of Service</a> say more about this.</p>
+        <p>If you were recorded by someone using FieldLogger, we do not have the recording. It is held by the person who made it, and you should contact them. You can also contact us, and we will help where we can.</p>
+
+        <h2>5. How information is used</h2>
+        <p>Information is used to provide the features you use, to find and fix crashes, to keep the proxy secure and prevent its misuse, to answer you when you contact us, and to meet legal obligations. It is not used for advertising or profiling, and neither we nor our providers use your content to train AI models. The AI services turn speech into text and draft tasks, action items and summaries for you to check. They are not used to make decisions about you or anyone else.</p>
+
+        <h2>6. Who receives information</h2>
+        <p>We use these providers, each for the purpose described in section 2:</p>
         <ul>
-            <li><strong>Device ID:</strong> We collect a device identifier for crash reporting and analytics.</li>
-            <li><strong>Usage Analytics:</strong> We collect anonymous analytics about app usage (number of tasks created, features used) via Firebase Analytics.</li>
+            <li>Apple (iCloud, App Store, Sign in with Apple): <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">privacy policy</a></li>
+            <li>OpenAI: <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">privacy policy</a></li>
+            <li>Deepgram: <a href="https://deepgram.com/privacy" target="_blank" rel="noopener">privacy policy</a></li>
+            <li>Anthropic: <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">privacy policy</a></li>
+            <li>Cloudflare: <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">privacy policy</a></li>
+            <li>Google (Firebase Crashlytics): <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">privacy information</a></li>
+            <li>Hugging Face: <a href="https://huggingface.co/privacy" target="_blank" rel="noopener">privacy policy</a></li>
+            <li>GitHub (hosts this page): <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">privacy statement</a></li>
         </ul>
+        <p>We may also disclose information if the law requires it, or to a successor if our business is transferred. We hold very little that could be disclosed. When you use the app's share and export features, your content goes wherever you send it.</p>
+        <p>We do not sell personal information, and we do not share it for advertising.</p>
 
-        <h2>How We Use Your Information</h2>
-        <p>We use your information to:</p>
+        <h2>7. How long information is kept</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Information</th>
+                        <th>Kept</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Your content on your device and in your iCloud</td>
+                        <td>Until you delete it</td>
+                    </tr>
+                    <tr>
+                        <td>Meeting audio on your device</td>
+                        <td>Until you delete the meeting</td>
+                    </tr>
+                    <tr>
+                        <td>Voice-note audio on your device</td>
+                        <td>Deleted once the note has been processed, or when you delete its task</td>
+                    </tr>
+                    <tr>
+                        <td>Audio sent to OpenAI and Deepgram</td>
+                        <td>Not kept after transcription</td>
+                    </tr>
+                    <tr>
+                        <td>Text sent to Anthropic</td>
+                        <td>Up to 30 days</td>
+                    </tr>
+                    <tr>
+                        <td>Proxy request records at Cloudflare</td>
+                        <td>Up to 7 days</td>
+                    </tr>
+                    <tr>
+                        <td>Crash reports at Google</td>
+                        <td>90 days</td>
+                    </tr>
+                    <tr>
+                        <td>Emails you send us</td>
+                        <td>Until we delete them. You can ask us to delete yours</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2>8. Deleting your information</h2>
         <ul>
-            <li><strong>Provide the Service:</strong> Enable task creation, voice recording, and transcription features.</li>
-            <li><strong>Sync Your Data:</strong> Store your tasks in CloudKit for multi-device sync (when enabled).</li>
-            <li><strong>Process Voice Input:</strong> Send audio recordings to OpenAI or Anthropic APIs for transcription and AI-powered task parsing.</li>
-            <li><strong>Improve the App:</strong> Analyze anonymous usage patterns to improve features and fix bugs.</li>
-            <li><strong>Communicate:</strong> Send important service updates (we will never send marketing emails without consent).</li>
+            <li><strong>Deleting a task</strong> removes it, with its photos, attachments and voice-note audio, from the device you delete it on and from your iCloud.</li>
+            <li><strong>Deleting a meeting</strong> removes its audio, transcript, summary and action items. Action items you copied to your main list stay until you delete them.</li>
+            <li><strong>Delete Account,</strong> in Settings, removes all of your content from the app on that device, requests its removal from your iCloud, cancels the app's reminders and alarms, and revokes the app's Sign in with Apple authorization. Removal from iCloud and from your other devices completes as they sync. If the app is installed on another device, remove it there as well. Deleting your account does not cancel your subscription, which you cancel with Apple.</li>
+            <li><strong>Deleting the app</strong> removes what is stored on that device. It does not remove your content from iCloud, and the sign-in identifier remains in the device's Keychain. To remove those, use Delete Account or Sign Out before you delete the app.</li>
         </ul>
+        <p>If the app is installed on more than one of your devices, deleting a task, photo or attachment on one device removes it from your iCloud and from the app on your other devices as they sync. Files that another device has already saved, including photos, attachments and voice-note audio, stay on that device until you remove the app from it.</p>
+        <p>Copies held by our providers are deleted on the schedules in section 7. Copies in your own device backups remain until those backups are replaced or deleted.</p>
 
-        <h2>Data Storage and Security</h2>
+        <h2>9. Security</h2>
+        <p>Content is encrypted in transit. On your device and in iCloud it is protected by Apple's security. The credentials for the AI services are held on our proxy and not inside the app. No system is perfectly secure, and we cannot guarantee security.</p>
 
-        <h3>Local Storage</h3>
+        <h2>10. Your choices and rights</h2>
         <ul>
-            <li>Tasks and user data are stored locally on your device using Core Data.</li>
-            <li>Voice recordings are temporarily stored during processing and deleted after transcription.</li>
+            <li>Turn AI processing on or off in the app's Settings.</li>
+            <li>Control the app's access to the microphone, speech recognition, camera and notifications in your device's Settings.</li>
+            <li>Save a copy of your content with Export My Data.</li>
+            <li>Delete your content as described in section 8.</li>
         </ul>
+        <p>Because your content is held on your device and in your iCloud, you can do most of this yourself in the app. For anything else, including a request to access, correct or delete information we hold, email us. We will answer within 30 days. We may ask for enough detail to confirm that the request is yours, or that you are authorized to make it for someone else. If we decline a request, we will tell you why, and you can reply to ask us to look at it again.</p>
 
-        <h3>Cloud Storage</h3>
+        <h2>11. Users outside the United States</h2>
+        <p>FieldLogger is operated from the United States. Information described in this policy is processed in the United States and in other countries where our providers operate.</p>
+        <p>If you are in the European Economic Area, the United Kingdom or Switzerland:</p>
         <ul>
-            <li>When multi-device sync is enabled, tasks are stored in Apple's CloudKit.</li>
-            <li>CloudKit data is encrypted in transit and at rest using Apple's security standards.</li>
-            <li>We do not have direct access to your CloudKit data.</li>
+            <li><strong>Controller.</strong> Wolfando LLC is the controller for the processing described in this policy.</li>
+            <li><strong>Legal bases.</strong> We process content you send through voice notes and Meeting Mode on the basis of your consent, which you give in the app and can withdraw at any time in Settings. We process crash reports and proxy request records on the basis of our legitimate interests in keeping the app working and secure. We process your emails to us in order to respond to you.</li>
+            <li><strong>Transfers.</strong> Our providers transfer information to the United States and other countries under safeguards such as the EU-U.S. Data Privacy Framework or standard contractual clauses, as described in their own terms.</li>
+            <li><strong>Your rights.</strong> You may ask to access, correct, delete, restrict or receive a copy of personal information we hold, and you may object to processing or withdraw consent. You may also complain to your local data protection authority.</li>
         </ul>
+        <p>When you record other people, you decide to make that recording, and you are responsible for it under the laws that apply to you.</p>
 
-        <h3>Third-Party Services</h3>
-        <ul>
-            <li><strong>OpenAI:</strong> Voice recordings are sent to OpenAI's Whisper API for transcription. OpenAI does not store audio data after processing. <a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI Privacy Policy</a></li>
-            <li><strong>Anthropic:</strong> Task text may be sent to Anthropic's Claude API for parsing. Anthropic does not train on user data. <a href="https://www.anthropic.com/legal/privacy" target="_blank">Anthropic Privacy Policy</a></li>
-            <li><strong>Firebase Analytics:</strong> Anonymous usage data is collected via Firebase. <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a></li>
-        </ul>
+        <h2>12. United States state privacy rights</h2>
+        <p>We do not sell personal information and do not share it for cross-context behavioral advertising. If the law of your state gives you rights to access, correct or delete personal information, email us and we will honor your request. We will not treat you differently for making a request.</p>
 
-        <h2>Data Sharing</h2>
-        <p>We do <strong>NOT</strong> sell your personal information. We share data only in these limited circumstances:</p>
-        <ul>
-            <li><strong>With Your Consent:</strong> When you explicitly approve data sharing.</li>
-            <li><strong>Service Providers:</strong> OpenAI, Anthropic, and Firebase process data on our behalf under strict privacy agreements.</li>
-            <li><strong>Legal Requirements:</strong> If required by law or to protect our legal rights.</li>
-        </ul>
+        <h2>13. Children</h2>
+        <p>FieldLogger is for adults. It is not directed to anyone under 18, and we do not knowingly collect personal information from children.</p>
 
-        <h2>Your Rights</h2>
-        <p>You have the right to:</p>
-        <ul>
-            <li><strong>Access Your Data:</strong> View all tasks and data stored in the app.</li>
-            <li><strong>Delete Your Data:</strong> Use the "Delete Account" feature in Settings to permanently delete all your data.</li>
-            <li><strong>Export Your Data:</strong> Request a copy of your data by contacting us.</li>
-            <li><strong>Revoke Access:</strong> Revoke FieldLogger's access via Settings → Apple ID → Sign in with Apple at any time.</li>
-        </ul>
-
-        <h2>Children's Privacy</h2>
-        <p>FieldLogger is not intended for users under 13 years old. We do not knowingly collect data from children under 13.</p>
-
-        <h2>Data Retention</h2>
-        <ul>
-            <li><strong>Active Accounts:</strong> We retain your data as long as your account is active.</li>
-            <li><strong>Deleted Accounts:</strong> When you delete your account, all data is permanently deleted within 7 days.</li>
-            <li><strong>Voice Recordings:</strong> Deleted immediately after transcription (typically within 60 seconds).</li>
-        </ul>
-
-        <h2>International Users</h2>
-        <p>FieldLogger is available globally. By using the app, you consent to data processing in the United States, where our servers and third-party services are located.</p>
-        <p>For users in the European Economic Area (EEA), you have additional rights under GDPR, including the right to data portability and the right to lodge a complaint with your local data protection authority.</p>
-
-        <h2>Changes to This Policy</h2>
-        <p>We may update this Privacy Policy from time to time. We will notify you of significant changes via the app or email. Continued use after changes indicates acceptance.</p>
-
-        <h2>Contact Us</h2>
-        <p>If you have questions about this Privacy Policy or your data:</p>
-        <p>
-            <strong>Email:</strong> <a href="mailto:admin@fieldloggerapp.com">admin@fieldloggerapp.com</a><br>
-            <strong>Website:</strong> <a href="https://fieldlogger.app">https://fieldlogger.app</a>
+        <h2>14. Changes and contact</h2>
+        <p>We may update this policy. We will post the updated policy at this address with a new date, and for material changes we will also note the change in the app's App Store update notes at least 14 days before it takes effect.</p>
+        <p class="contact">
+            Wolfando LLC<br>
+            82 Wendell Ave Ste 100, Pittsfield, MA 01201, USA<br>
+            Telephone: +1 (508) 686-1381<br>
+            Email: <a href="mailto:admin@fieldloggerapp.com">admin@fieldloggerapp.com</a>
         </p>
 
         <hr style="margin: 30px 0; border: none; border-top: 1px solid rgba(255, 255, 255, 0.1);">
         <p style="text-align: center; color: rgba(255, 255, 255, 0.5); font-size: 0.9rem;">
-            © 2025 FieldLogger Pro. All rights reserved.<br>
-            This privacy policy complies with Apple App Store requirements, GDPR, and CCPA regulations.
+            © 2026 Wolfando LLC. All rights reserved.
         </p>
     </div>
 </body>
